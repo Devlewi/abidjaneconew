@@ -21,24 +21,24 @@ const EspacePub300x1000: React.FC = () => {
   if (!isClient) return null;
 
   const cacheBuster = Math.floor(Math.random() * 1_000_000_000);
-  const iframeSrc = `https://adserver.cynomedia.com/www/delivery/afr.php?zoneid=289&cb=${cacheBuster}`;
+  const iframeSrc = `https://adserver.cynomedia.com/www/delivery/afr.php?zoneid=360&cb=${cacheBuster}`;
 
   return (
-    <div className="w-full max-w-[300px] h-[1226px] bg-gray-300 mx-auto rounded shadow-lg relative mt-[20px] sm:mt-0 overflow-hidden">
+    <div className="w-full max-w-[300px] h-[1200px] bg-gray-300 mx-auto rounded shadow-lg relative mt-[20px] sm:mt-0 overflow-hidden">
       <span className="absolute z-10 left-1/2 -translate-x-1/2 top-2 text-gray-600 text-[14px] bg-white/70 px-2 py-1 rounded">
         {advertisespace}
       </span>
 
       <iframe
-        id="a498720e"
-        name="a498720e"
+        id="ab24a97c"
+        name="ab24a97c"
         src={iframeSrc}
         frameBorder="0"
         scrolling="no"
         width="300"
-        height="1226"
+        height="1200"
         allow="autoplay"
-        title="Publicité 300x1000"
+        title="Publicité 300x1200"
         className="absolute inset-0"
       ></iframe>
 
